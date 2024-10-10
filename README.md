@@ -22,7 +22,7 @@
 - [Axios](https://www.axios.com) - News website with a focus on brevity and clarity
 - [Skimfeed](https://skimfeed.com) - News aggregator with a minimal interface
 - [Context News](https://www.context.news) - News summaries with added context
-- [NPR Text-Only Version](https://text.npr.org) - Text-only version of NPR news
+- [NPR Text-Only Version](https://text.npr.org) - Text-only version of NPR news (and for individual NPR sites like https://wusf.org you can now add /text e.g. https://wusf.org/text)
 
 ## Lightweight News Sites that are not Text Only
 
