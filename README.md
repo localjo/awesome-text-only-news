@@ -23,6 +23,7 @@
 - [Skimfeed](https://skimfeed.com) - News aggregator with a minimal interface
 - [Context News](https://www.context.news) - News summaries with added context
 - [NPR Text-Only Version](https://text.npr.org) - Text-only version of NPR news
+- [Helium MCP](https://github.com/connerlambden/helium-mcp) — Real-time news with 37-dimension bias scoring, ML options pricing, and live market data. [Interactive demo](https://connerlambden.github.io/helium-news-explorer/) · [REST API](https://heliumtrades.com/mcp-page/)
 
 ## Lightweight News Sites that are not Text Only
 
